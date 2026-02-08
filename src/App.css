@@ -1,0 +1,123 @@
+.quiz-wrapper {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  
+}
+
+@font-face {
+  font-family: 'StretchPro Bold';
+  src: url('src/assets/fonts/StretchPro.otf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nexa-Heavy';
+  src: url('src/assets/fonts/Nexa-Heavy.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+@font-face {
+  font-family: 'Nexa-Heavy';
+  src: url('src/assets/fonts/Nexa-Heavy.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1{
+  font-size: 50px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #f5f6ff;
+  text-align: center;
+  font-family: 'StretchPro Bold', sans-serif;
+  letter-spacing: 2px;
+}
+
+p{
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #666;
+  text-align: center;
+  font-family: 'Nexa-Heavy', sans-serif;
+
+}
+
+h2{
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  font-family: 'Nexa-Heavy', sans-serif;
+}
+
+/* Animasi untuk jawaban benar */
+button.correct {
+  background-color: #4CAF50 !important; /* Hijau */
+  color: rgb(255, 255, 255);
+  transform: scale(1.05);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Animasi untuk jawaban salah */
+button.incorrect {
+  background-color: #f44336 !important; /* Merah */
+  color: rgb(255, 255, 255);
+  animation: shake 0.5s;
+}
+
+/* Transisi default untuk button */
+button {
+  transition: background-color 0.3s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+/* Layout untuk daftar jawaban */
+.answer-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+button {
+  width: 100%;
+  padding: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  transition: background-color 0.3s;
+  background: linear-gradient(to bottom, #5e6a97, #4c4caf);
+  color: white;
+  font-family: 'Nexa-Heavy', sans-serif;
+}
+
+button:hover {
+  background-color: linear-gradient(to bottom, #4c4caf, #5e6a97);
+  background: #4c4caf;
+  transform: translate Y(-2px);
+  box-shadow: #beebeb 0px 4px 15px;
+
+}
+
+button.incorrect:hover {
+  box-shadow :#e56158 0px 4px 15px;
+}
+  

@@ -1,0 +1,15 @@
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #333;
+  color: #f5f7fa;
+  line-height: 1.5;
+}
+
+body{
+  margin: 0;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  min-height: 100vh;
+}
